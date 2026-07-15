@@ -245,7 +245,6 @@ Academic Year: **2023/2024**
 **Diogo Luz**
 
 - GitHub: https://github.com/diogoluz91
-- LinkedIn: https://www.linkedin.com/in/dluz91/
 
 ---
 
