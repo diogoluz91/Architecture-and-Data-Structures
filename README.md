@@ -227,7 +227,7 @@ Lab4/
 ---
 # Notes
 
-Lab4 is incomplete due to lack of time. There may be some errors e Labs1, 2 and 3, but nothing major.
+Lab4 is incomplete due to lack of time. There may be some errors in Lab 1, 2 and 3, but nothing major.
 
 ---
 # Course
