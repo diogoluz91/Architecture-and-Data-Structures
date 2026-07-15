@@ -235,7 +235,7 @@ Lab4 is incomplete due to lack of time. There may be some errors in Lab 1, 2 and
 **Algorithms and Data Structures**
 
 University of Algarve (UAlg)
-
+Professor João Dias
 Academic Year: **2023/2024**
 
 ---
